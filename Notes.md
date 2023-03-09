@@ -13,6 +13,14 @@ The first issue I ran into is that the `ref` assembly is loaded for `Microsoft.D
 
 The package `Microsoft.Data.SqlClient` depends on [Microsoft.Data.SqlClient.SNI](https://nuget.info/packages/Microsoft.Data.SqlClient.SNI.runtime/5.1.0) so that package needs a runtime assembly to be loaded as well.
 
+Currently I'm trying to figure out how to load the dll for this package, which doesn't seem to be working. To test it I'm building `SqlClient.Tests` on the command line with `dotnet build`.
+
+I'm also getting a different error when I try to build the project in Visual Studio: `Severity	Code	Description	Project	File	Line	Suppression 
+
+```
+The type provider 'C:\Projects\FSharp.Data.SqlClient\bin\netstandard2.1\FSharp.Data.SqlClient.dll' reported an error: The type provider designer assembly 'FSharp.Data.SqlClient.DesignTime.dll' could not be loaded from folder 'C:\Projects\FSharp.Data.SqlClient\bin\netstandard2.1'.
+The exception reported was: System.IO.FileNotFoundException - Could not load file or assembly 'netstandard, Version=2.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' or one of its dependencies. The system cannot find the file specified.
+```
 
 I wonder if I could avoid these issues by using a merged TP without a separate [TPDTC)](https://fsprojects.github.io/FSharp.TypeProviders.SDK/technical-notes.html#The-Type-Provider-Design-Time-Component-TPDTC).
 
