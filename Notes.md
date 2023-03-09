@@ -6,6 +6,6 @@ While `Microsoft.Data.SqlClient` is a modern package will full support for .NET 
 
 ## Information on Type Providers
 
-https://github.com/fsharp/fslang-design/blob/main/tooling/FST-1003-loading-type-provider-design-time-components.md
-https://github.com/dotnet/fsharp/issues/3736
-https://github.com/fsharp/fslang-design/issues/229
+- https://github.com/fsharp/fslang-design/blob/main/tooling/FST-1003-loading-type-provider-design-time-components.md
+- https://github.com/dotnet/fsharp/issues/3736
+- https://github.com/fsharp/fslang-design/issues/229
